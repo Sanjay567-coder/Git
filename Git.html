@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Find Largest Number</h2>
+<p id="largest"></p>
+<script>
+ let arr = [25, 89, 12, 56, 44];
+ let max = arr[0];
+ for (let i = 1; i < arr.length; i++)
+{
+ if (arr[i] > max) {
+ max = arr[i];
+ } }
+document.getElementById("largest").innerText = "Largest number =" + max;
+</script> </body> </html>
